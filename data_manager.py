@@ -19,4 +19,4 @@ def save_data(data):
         with open(DATA_FILE, "w") as f:
             json.dump(data, f, indent=4)
     except IOError as e:
-        print(f"Error saving data: {e}")
+        print(f"Error  data: {e}")
